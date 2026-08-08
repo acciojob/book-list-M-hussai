@@ -31,6 +31,7 @@ button.addEventListener("click",() => {
     box.setAttribute("style","background-color:lightgrey;")
     box.innerHTML=`<td>${res1}<td>${res2}<td>${res3}`
     let btn2=document.createElement("button")
+	    btn2.classList.add("delete")
     btn2.textContent="X"
     btn2.setAttribute("style","background-color:red;color:white;")
 box.append(btn2)
