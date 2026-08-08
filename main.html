@@ -13,9 +13,9 @@
 	<h1>My<span>Book</span>List</h1>
 	<div class="form-group">
 		
-			<label for="tit">Title</label>
+			<label for="title">Title</label>
 				<br>
-				<input id="tit" type="text">
+				<input id="title" type="text">
 			<br>
 			<label for="author">Author</label>
 				<br>
@@ -25,12 +25,23 @@
 				<br>
 				<input id="isbn" type="text">
 			<br>
-			<button id="btn">Add book</button>
+			<button id="submit">Add book</button>
 		
 	</div>
 <br>
 <br>
-	<div id="ans"></div>
+	<table class="table-striped">
+		<thead>
+			<tr>
+				<td><B>Title</B></td>
+				<td><b>Author</b></td>
+				<td><b>ISBN#</b</td>
+				<td></td>
+			</tr>
+		</thead>
+		<tbody id="book-list">
+	</table>
+	<!-- <div id="ans"></div> -->
     <script src="./script.js"></script>
 
 </body>

@@ -1,20 +1,21 @@
 //your JS code here. If required.
-const titleInput = document.getElementById("tit");
+const titleInput = document.getElementById("title");
 const authorInput = document.getElementById("author");
 const isbnInput = document.getElementById("isbn");
-const button = document.getElementById("btn");
+const button = document.getElementById("submit");
 const ans = document.getElementById("ans");
-let table=document.createElement("table")
-    table.setAttribute("style","width:100%;")
-    let main=document.createElement("tr")
-    // main.style.backgroundColor="white"
+const table=document.getElementById("book-list");
+// let table=document.createElement("table")
+//     table.setAttribute("style","width:100%;")
+//     let main=document.createElement("tr")
+//     // main.style.backgroundColor="white"
    
     
-main.innerHTML=`<td><b>Title</td><td><b>Author</td><td><b>ISBN#</td><td></b></td>`
- main.setAttribute("style","-bottom:2px solid;")
-table.append(main)
-    ans.append(table)
-// const btn=document.getElementById("btn")
+// main.innerHTML=`<td><b>Title</td><td><b>Author</td><td><b>ISBN#</td><td></b></td>`
+//  main.setAttribute("style","-bottom:2px solid;")
+// table.append(main)
+//     ans.append(table)
+// // const btn=document.getElementById("btn")
 // const title=document.getElementById("tit")
 button.addEventListener("click",() => {
     const res1=titleInput.value
@@ -34,8 +35,8 @@ button.addEventListener("click",() => {
     btn2.setAttribute("style","background-color:red;color:white;")
 box.append(btn2)
     table.append(box)
-    ans.append(table)
-
+    // ans.append(table)
+console.log(box)
     btn2.addEventListener("click",()=>{
         box.remove()
     })
